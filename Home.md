@@ -9,6 +9,7 @@
 * `flux2Q` - total band flux to gas production rate.
 * `Q2flux` - gas production rate to total band flux.
 * `m2QH2O` - apparent magnitude to water production rate using the Jorda et al. relationship.
+* `azphot` - photometry based on azimuthal average/median profile.
 
 `enhance` module
 * `radial` - normalize image with a 1/ρ surface brightness profile
