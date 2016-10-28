@@ -15,6 +15,8 @@
 * `m11` - correct apparent magnitude to r_h=1 au, Δ=1 au.
 * `m110` - correct apparent magnitude to r_h=1 au, Δ=1 au, phase=0°.
 
+`jet???` - plot great circles (or half) given a positional angle and sky coordinates.
+
 `enhance` module
 * `radial` - normalize image with a 1/ρ surface brightness profile.
 * `azimuthal` - normalize image with an azimuthal average.
@@ -27,6 +29,7 @@
 * `synchrones` - generate synchrones (lines of constant ejection date).
 
 More general utilities that are/should go elsewhere:
+* Solar flux: solar flux density at 1 au, generally useful throughout the Solar System.
 * Near-Earth Asteroid Thermal Model: best in an asteroid package.
 * Periodograms and periodicity finding.
 * Ephemerides: low precision OK for observation planning.
