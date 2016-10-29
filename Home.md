@@ -14,6 +14,7 @@
 * `phaseHM` - Halley-Marcus dust phase function, compiled by D. Schleicher.
 * `Q2flux` - Gas production rate to total band flux.
 * `specgrad` - Compute spectral reflectivity gradient.
+* `hb` - Submodule for working with Hale-Bopp filter photometry.
 
 
 ## `image` - Spatial analysis and image enhancement
