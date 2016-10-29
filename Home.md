@@ -1,22 +1,22 @@
 # cometutils sketch and ideas
 
-`photometry` module - 
+## `photometry`
 * `afrho2fluxd` - Afρ quantity to flux density.
 * `afrho2Q` - Approximate Afρ quantity to dust production rate.
 * `efrho2fluxd` - εfρ quantity to flux density.
 * `fluxd2afrho` - Flux density to Afρ quantity.
 * `fluxd2efrho` - Flux density to εfρ quantity.
 * `flux2Q` - Total band flux to gas production rate.
-* `Q2flux` - Gas production rate to total band flux.
+* `m11` - Correct apparent magnitude to r_h=1 au, Δ=1 au.
+* `m110` - Correct apparent magnitude to r_h=1 au, Δ=1 au, phase=0°.
 * `m2QH2O` - Apparent magnitude to water production rate using the Jorda et al. (2008) relationship.
 * `phaseH` - Halley dust phase function, derived by Schleicher et al. (1998).
 * `phaseHM` - Halley-Marcus dust phase function, compiled by D. Schleicher.
-* `m11` - Correct apparent magnitude to r_h=1 au, Δ=1 au.
-* `m110` - Correct apparent magnitude to r_h=1 au, Δ=1 au, phase=0°.
+* `Q2flux` - Gas production rate to total band flux.
+* `specgrad` - Compute spectral reflectivity gradient.
 
-`jet???` - plot (half) great circles given a position angle and sky coordinates.
 
-`image` module - Spatial analysis and image enhancement.
+## `image` - Spatial analysis and image enhancement
 * `azimuthal` - Normalize image with an azimuthal average or median.
 * `larson_sekanina` - Edge detection with a rotational gradient filter.
 * `radial` - Normalize image with a 1/ρ surface brightness profile.
@@ -27,15 +27,23 @@
 * `rad_profile` - Surface brightness distribution versus distance.
 * `az_profile` - Surface brightness distribution versus azimuth.
 
-`dynamics` module - Gas and dust in space.
+
+## `dynamics` - Gas and dust in space
 * `haser` - Gas coma radial profile based on the Haser (1957) model.
 * `syndynes` - Generate syndynes (lines of constant β).
 * `synchrones` - Generate synchrones (lines of constant ejection date).
 * `vectorial` - Gas coma radial profile based on the vectorial model of Festou (1981).
 
-`recipes` module - Examples for common tasks without dedicated functions.
+
+## `recipes` - Examples for common tasks without dedicated functions
 * `azphot` - Photometry based on azimuthal median profile.
 
+
+## Unsorted
+`jet???` - plot (half) great circles given a position angle and sky coordinates.
+
+
+## Other useful things
 More general utilities that are/should go elsewhere:
 * Aperture photometry: use photutils, https://github.com/astropy/photutils .
 * Solar flux: solar flux density at 1 au, generally useful throughout the Solar System.
