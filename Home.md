@@ -19,12 +19,12 @@
 
 ## `image` - Spatial analysis and image enhancement
 * `comet_centroid` - Centroid on an active comet, predicting the nucleus location.
-* `az_profile` - Surface brightness distribution versus azimuth.
-* `rad_profile` - Surface brightness distribution versus distance.
-* `azimuthal_filter` - Normalize image with an azimuthal average or median.
+* `azimuthal_profile` - Surface brightness distribution versus azimuth.
+* `radial_profile` - Surface brightness distribution versus distance.
+* `azimuthal_norm` - Normalize image with an azimuthal average or median.
 * `larson_sekanina_filter` - Edge detection with a rotational gradient filter.
-* `radial_norm_filter` - Normalize image with a 1/ρ surface brightness profile.
-* `rotational_filter` - Subtract a rotated copy of the image.
+* `radial_norm` - Normalize image with a 1/ρ surface brightness profile.
+* `rotational_filter` - Subtract or normalize with a rotated copy of the image.
 * `rvsf` - Radially variable spatial filter.
 * `unsharp_mask` - Edge detection with an unsharp mask.
 * `rect2polar` - Transform an image from rectangular to polar coordinates.
