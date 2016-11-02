@@ -18,7 +18,7 @@
 
 
 ## `image` - Spatial analysis and image enhancement
-* `comet_centroid` - Centroid on an active comet, predicting the nucleus location.
+* `comet_centroid` - Centroid on an active comet, predicting the nucleus location from coma+tail shape.
 * `azimuthal_profile` - Surface brightness distribution versus azimuth.
 * `radial_profile` - Surface brightness distribution versus distance.
 * `azimuthal_norm` - Normalize image with an azimuthal average or median.
