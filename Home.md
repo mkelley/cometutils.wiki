@@ -15,6 +15,17 @@
 * `Q2flux` - Gas production rate to total band flux.
 * `specgrad` - Compute spectral reflectivity gradient.
 * `hb` - Submodule for working with Hale-Bopp filter photometry.
+  * `cal_oh` - Compute OH calibration coefficients.
+  * `continuum_color` - Compute continuum color `Rm`.
+  * `ext_aerosol_bc` - Aerosol extinction for BC filter.
+  * `ext_aerosol_oh` - Aerosol extinction for OH filter
+  * `ext_total_oh` - Total extinction for OH filter.
+  * `ext_ozone_oh` - Ozone extnction for OH filter.
+  * `ext_rayleigh_oh` - Rayleigh extinction for OH filter.
+  * `flux_gas` - Convert gas filter magnitude to total band flux.
+  * `flux_oh` - Convert OH magnitude to total band flux.
+  * `fluxd_continuum` - Extrapolate BC continuum to another filter.
+  * `Rm2specgrad` - Convert continuum color `Rm` to spectral reflectivity gradient `S`.
 
 
 ## `image` - Spatial analysis and image enhancement
