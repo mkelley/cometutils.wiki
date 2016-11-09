@@ -58,10 +58,12 @@
 
 
 ## Other useful things
-More general utilities that are/should go elsewhere:
-* Aperture photometry: use photutils, https://github.com/astropy/photutils .
-* Solar flux: solar flux density at 1 au, generally useful throughout the Solar System.
-* Near-Earth Asteroid Thermal Model: best in an asteroid package.
-* Periodograms and periodicity finding.
-* Ephemerides: low precision OK for observation planning.
-* Observation planning utilities that easily handle moving targets.
+* More general utilities that are/should go elsewhere:
+  * Aperture photometry: use photutils, https://github.com/astropy/photutils .
+  * Solar flux: solar flux density at 1 au, generally useful throughout the Solar System.
+  * Near-Earth Asteroid Thermal Model: best in an asteroid package.
+  * Periodograms and periodicity finding.
+  * Ephemerides: low precision OK for observation planning.
+  * Observation planning utilities that easily handle moving targets.
+
+* Develop a quick analysis tool for comet images with Ginga.
