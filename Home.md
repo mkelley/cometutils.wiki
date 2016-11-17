@@ -13,6 +13,8 @@
 * `phaseH` - Halley dust phase function, derived by Schleicher et al. (1998).
 * `phaseHM` - Halley-Marcus dust phase function, compiled by D. Schleicher.
 * `Q2flux` - Gas production rate to total band flux.
+* `redden_func` - Function decorator that reddens a spectrum returned by another function. ???
+* `redden_spec` - Redden the given spectrum with a constant reflectivity gradient.
 * `specgrad` - Compute spectral reflectivity gradient.
 * `hb` - Submodule for working with Hale-Bopp filter photometry.
   * `cal_oh` - Compute OH calibration coefficients.
