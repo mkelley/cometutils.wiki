@@ -50,6 +50,8 @@
 * `synchrones` - Generate synchrones (lines of constant ejection date).
 * `vectorial` - Gas coma radial profile based on the vectorial model of Festou (1981).
 
+## `geometry` - Observing geometry.
+* `projected_vector` - Position angle of a vector, given an observation's coordinates.
 
 ## `recipes` - Examples for common tasks without dedicated functions
 * `azphot` - Photometry based on azimuthal median profile.
