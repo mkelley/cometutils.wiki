@@ -69,6 +69,6 @@
   * Periodograms and periodicity finding.
   * Ephemerides: low precision OK for observation planning.
   * Observation planning utilities that easily handle moving targets.
-  * Co-moving WCS: create a WCS centered in a moving target's rest frame, based on an existing WCS.
+  * Co-moving WCS: create a WCS centered in a moving target's rest frame, potentially based on an existing WCS.
 
 * Develop a quick analysis tool for comet images with Ginga.
