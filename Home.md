@@ -58,8 +58,8 @@
 
 
 ## Unsorted
-`jet???` - plot (half) great circles given a position angle and sky coordinates.
-
+* `jet???` - plot (half) great circles given a position angle and sky coordinates.
+* `sublimation` - Cowan and A'Hearn (1979) sublimation model (including all updates since).
 
 ## Other useful things
 * More general utilities that are/should go elsewhere:
