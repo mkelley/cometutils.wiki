@@ -67,6 +67,7 @@
   * Solar flux: solar flux density at 1 au, generally useful throughout the Solar System.
   * Near-Earth Asteroid Thermal Model: best in an asteroid package.
   * Periodograms and periodicity finding.
+    * [Lomb-Scargle](http://docs.astropy.org/en/stable/stats/lombscargle.html) analysis is in Astropy.
   * Ephemerides: low precision OK for observation planning.
   * Observation planning utilities that easily handle moving targets.
   * Co-moving WCS: create a WCS centered in a moving target's rest frame, potentially based on an existing WCS.
