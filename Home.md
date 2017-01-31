@@ -60,6 +60,8 @@
 ## Unsorted
 * `jet???` - plot (half) great circles given a position angle and sky coordinates.
 * `sublimation` - Cowan and A'Hearn (1979) sublimation model (including all updates since).
+* `parse_comet` - Parse a string and return a comet designation.
+* `parse_asteroid` - Parse a string and return an asteroid designation.
 
 ## Other useful things
 * More general utilities that are/should go elsewhere:
